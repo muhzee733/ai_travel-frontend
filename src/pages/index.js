@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useSession, signIn, signOut } from "next-auth/react";
 import { useRouter } from "next/router";
 import Link from "next/link";
+import Head from "next/head";
 
 const stats = [
   { label: "Trips planned", value: "1,248" },
@@ -76,7 +77,15 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-slate-50">
+    <>
+      <Head>
+        <title>Airtrail | AI Travel Desk</title>
+        <meta
+          name="description"
+          content="Plan, book, and manage trips with AI-powered itineraries and live travel support."
+        />
+      </Head>
+      <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-slate-50">
       <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_20%_20%,#38bdf8,transparent_25%),radial-gradient(circle_at_80%_0%,#a78bfa,transparent_25%),radial-gradient(circle_at_50%_80%,#22d3ee,transparent_30%)]" />
       <header className="relative z-10 mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-6">
         <div className="flex items-center gap-2 text-lg font-semibold tracking-tight">
@@ -328,6 +337,7 @@ export default function Home() {
           </div>
         </section>
       </main>
-    </div>
+      </div>
+    </>
   );
 }

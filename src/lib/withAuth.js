@@ -1,6 +1,7 @@
 import { useSession } from "next-auth/react";
 import { useRouter } from "next/router";
 import { useEffect } from "react";
+import { LoadingScreen } from "@/components/LoadingScreen";
 
 export function withAuth(Component) {
   return function Protected(props) {
@@ -15,11 +16,11 @@ export function withAuth(Component) {
     }, [router, status]);
 
     if (status === "loading") {
-      return (
-        <div className="flex min-h-screen items-center justify-center bg-slate-950 text-slate-200">
-          Checking access...
-        </div>
-      );
+      return <LoadingScreen message="Checking access..." />;
+    }
+
+    if (status === "unauthenticated") {
+      return <LoadingScreen message="Redirecting to login..." />;
     }
 
     return <Component {...props} />;

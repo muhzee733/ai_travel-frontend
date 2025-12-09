@@ -1,6 +1,7 @@
 import { useSession, signOut } from "next-auth/react";
 import { withAuth } from "@/lib/withAuth";
 import Link from "next/link";
+import Head from "next/head";
 
 const trips = [
   {
@@ -34,7 +35,15 @@ function Dashboard() {
   const { data: session } = useSession();
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-50">
+    <>
+      <Head>
+        <title>Dashboard | Airtrail</title>
+        <meta
+          name="description"
+          content="View your trips, alerts, and travel stats in Airtrail."
+        />
+      </Head>
+      <div className="min-h-screen bg-slate-950 text-slate-50">
       <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_20%_20%,#38bdf8,transparent_25%),radial-gradient(circle_at_80%_0%,#a78bfa,transparent_25%),radial-gradient(circle_at_50%_80%,#22d3ee,transparent_30%)]" />
       <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-col gap-8 px-6 py-10">
         <header className="flex flex-wrap items-center justify-between gap-4">
@@ -194,6 +203,7 @@ function Dashboard() {
         </section>
       </div>
     </div>
+    </>
   );
 }
 

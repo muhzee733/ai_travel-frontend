@@ -1,8 +1,14 @@
 import Link from "next/link";
+import Head from "next/head";
 
 export default function NotFoundPage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-slate-950 px-4 text-slate-50">
+    <>
+      <Head>
+        <title>404 | Airtrail</title>
+        <meta name="description" content="Page not found." />
+      </Head>
+      <div className="flex min-h-screen items-center justify-center bg-slate-950 px-4 text-slate-50">
       <div className="max-w-md rounded-3xl bg-white/5 p-8 text-center ring-1 ring-white/10">
         <p className="text-xs uppercase tracking-[0.2em] text-slate-400">
           404
@@ -27,5 +33,6 @@ export default function NotFoundPage() {
         </div>
       </div>
     </div>
+    </>
   );
 }
