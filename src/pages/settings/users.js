@@ -42,7 +42,7 @@ export default function UsersRolesPage() {
   }, [users, selected]);
 
   return (
-    <DashboardLayout>
+    <DashboardLayout pageTitle="Users & Roles">
       <div className="space-y-4">
         <div>
           <p className="text-xs uppercase tracking-[0.2em] text-gray-500">

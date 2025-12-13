@@ -107,7 +107,7 @@ export default function PermissionsPage() {
   ];
 
   return (
-    <DashboardLayout>
+    <DashboardLayout pageTitle="Permissions">
       <div className="space-y-4">
         <div>
           <p className="text-xs uppercase tracking-[0.2em] text-gray-500">

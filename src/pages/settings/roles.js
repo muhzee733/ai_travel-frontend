@@ -137,7 +137,7 @@ export default function RolesPage() {
   };
 
   return (
-    <DashboardLayout>
+    <DashboardLayout pageTitle="Roles">
       <div className="space-y-4">
         <div>
           <p className="text-xs uppercase tracking-[0.2em] text-gray-500">

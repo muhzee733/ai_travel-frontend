@@ -75,7 +75,7 @@ export default function ProfilePage() {
   };
 
   return (
-    <DashboardLayout>
+    <DashboardLayout pageTitle="My Profile">
       <div className="space-y-6">
         <div className="flex items-center justify-between">
           <div>
