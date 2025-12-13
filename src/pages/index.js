@@ -112,7 +112,7 @@ export default function Home() {
                 {session.user.email || "Signed in"}
               </span>
               <button
-                onClick={() => signOut({ callbackUrl: "/" })}
+                onClick={() => signOut({ callbackUrl: "/login" })}
                 className="rounded-full bg-white px-4 py-2 font-semibold text-slate-900 shadow-lg shadow-cyan-400/30 transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-cyan-400/40"
               >
                 Sign out

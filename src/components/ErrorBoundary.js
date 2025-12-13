@@ -1,4 +1,5 @@
 import { Component } from "react";
+import Link from "next/link";
 
 export class ErrorBoundary extends Component {
   constructor(props) {
@@ -27,18 +28,18 @@ export class ErrorBoundary extends Component {
               Please refresh the page or return to the dashboard.
             </p>
             <div className="mt-4 flex justify-center gap-3 text-sm font-semibold">
-              <a
+              <Link
                 href="/dashboard"
                 className="rounded-full bg-cyan-400 px-4 py-2 text-slate-900 shadow-lg shadow-cyan-400/40"
               >
                 Go to dashboard
-              </a>
-              <a
+              </Link>
+              <Link
                 href="/"
                 className="rounded-full bg-white/10 px-4 py-2 text-slate-50 ring-1 ring-white/15"
               >
                 Home
-              </a>
+              </Link>
             </div>
           </div>
         </div>
